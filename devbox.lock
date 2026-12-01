@@ -542,7 +542,7 @@
         }
       }
     },
-    "pnpm@latest": {
+    "pnpm@12.9.0": {
       "last_modified": "2026-11-29T13:33:18Z",
       "resolved": "github:NixOS/nixpkgs/d9479961b0aad699cf4ab2f6b5b4d8751dabeaea#pnpm",
       "source": "devbox-search",
