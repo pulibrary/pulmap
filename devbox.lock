@@ -777,7 +777,7 @@
         }
       }
     },
-    "shared-mime-info@latest": {
+    "shared-mime-info@2.5.1": {
       "last_modified": "2026-11-29T13:33:18Z",
       "resolved": "github:NixOS/nixpkgs/d9479961b0aad699cf4ab2f6b5b4d8751dabeaea#shared-mime-info",
       "source": "devbox-search",
