@@ -19,7 +19,7 @@
   ],
   "lockFileMaintenance": {
     "enabled": true,
-    "automerge": false,
+    "automerge": true,
     "schedule": [
       "* 20-23 * * 1"
     ]
