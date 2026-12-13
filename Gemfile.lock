@@ -174,7 +174,7 @@ GEM
     factory_bot_rails (6.5.1)
       factory_bot (~> 6.5)
       railties (>= 6.1.0)
-    faraday (2.15.1)
+    faraday (2.16.0)
       faraday-net_http (>= 2.0, < 3.6)
       json
       logger
@@ -695,7 +695,7 @@ GEM
     responders (3.2.1)
       actionpack (>= 7.0)
       railties (>= 7.0)
-    rexml (3.4.5)
+    rexml (3.4.7)
     rgeo (3.1.0)
     rgeo-geojson (2.2.0)
       multi_json (~> 1.15)
@@ -843,10 +843,10 @@ GEM
       activesupport
       faraday (~> 2.0)
       faraday-follow_redirects
-    webmock (4.4.0)
+    webmock (4.4.1)
       addressable (>= 2.8.0)
       crack (>= 0.4.6)
-      diff-lcs (~> 1.3)
+      diff-lcs (>= 1.3, < 3)
       hashdiff (>= 0.4.0, < 2.0.0)
     websocket (1.2.11)
     websocket-driver (0.9.2)
