@@ -139,121 +139,107 @@
         }
       }
     },
-    "libffi@3.8.0": {
-      "last_modified": "2026-11-29T13:33:18Z",
-      "resolved": "github:NixOS/nixpkgs/d9479961b0aad699cf4ab2f6b5b4d8751dabeaea#libffi",
+    "libffi@3.8.1": {
+      "last_modified": "2026-12-17T07:46:21Z",
+      "resolved": "github:NixOS/nixpkgs/1e69be93f90631933f1b6cb823bc985c152d2575#libffi",
       "source": "devbox-search",
-      "version": "3.8.0",
+      "version": "3.8.1",
       "systems": {
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/qpff97951a4mgdyp1ynl7vw9akfrh27f-libffi-3.8.0",
+              "path": "/nix/store/vbd5nkn9asak2r052w33sfh4a0pkp08k-libffi-3.8.1",
               "default": true
             },
             {
               "name": "man",
-              "path": "/nix/store/r6nkflpi3qzl0bmr8w4gmwhspyl90xml-libffi-3.8.0-man",
+              "path": "/nix/store/lsn7bs7mbhfm5qjmpbcb1dxybr7v0x2y-libffi-3.8.1-man",
               "default": true
             },
             {
               "name": "dev",
-              "path": "/nix/store/722slck8vwvdp21pr2rgzbrhqk25lmyk-libffi-3.8.0-dev"
+              "path": "/nix/store/jr03g7lc73zn7mcgy5kwjigayqbzp0ba-libffi-3.8.1-dev"
             },
             {
               "name": "info",
-              "path": "/nix/store/hcdzmllx74i8d7aly7lirh6pdydi608y-libffi-3.8.0-info"
+              "path": "/nix/store/xlb5nskb4jdb0yhngqkjfljg9i9f12nq-libffi-3.8.1-info"
             }
           ],
-          "store_path": "/nix/store/qpff97951a4mgdyp1ynl7vw9akfrh27f-libffi-3.8.0"
+          "store_path": "/nix/store/vbd5nkn9asak2r052w33sfh4a0pkp08k-libffi-3.8.1"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/lb2n00r7q8wjx0xxrkmr4iv8xwpraa76-libffi-3.8.0",
+              "path": "/nix/store/sbkixlys5sf8y4lkq497bpaw0knijcdk-libffi-3.8.1",
               "default": true
             },
             {
               "name": "man",
-              "path": "/nix/store/x4f75cgdj13pqx6vxhxqqwmy20ic80a6-libffi-3.8.0-man",
+              "path": "/nix/store/d5f7jf89zmirqidwl3hmicmy9k17wjrn-libffi-3.8.1-man",
               "default": true
             },
             {
               "name": "dev",
-              "path": "/nix/store/r0n8shipbvwcs55dgx8z7phj1p7cziwi-libffi-3.8.0-dev"
+              "path": "/nix/store/npx722hf5jwsdjwi7hfqm7pypdjkgji4-libffi-3.8.1-dev"
             },
             {
               "name": "info",
-              "path": "/nix/store/iwpnhapdhbfw5z23dgrk51p06mrwi4v3-libffi-3.8.0-info"
+              "path": "/nix/store/4q7vv5m5grc666v2xdj7w3gfrj44hki2-libffi-3.8.1-info"
             }
           ],
-          "store_path": "/nix/store/lb2n00r7q8wjx0xxrkmr4iv8xwpraa76-libffi-3.8.0"
+          "store_path": "/nix/store/sbkixlys5sf8y4lkq497bpaw0knijcdk-libffi-3.8.1"
         }
       }
     },
-    "libyaml@0.2.5": {
-      "last_modified": "2026-11-29T13:33:18Z",
-      "resolved": "github:NixOS/nixpkgs/d9479961b0aad699cf4ab2f6b5b4d8751dabeaea#libyaml",
+    "libyaml@0.2.6": {
+      "last_modified": "2026-12-17T07:46:21Z",
+      "resolved": "github:NixOS/nixpkgs/1e69be93f90631933f1b6cb823bc985c152d2575#libyaml",
       "source": "devbox-search",
-      "version": "0.2.5",
+      "version": "0.2.6",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/vfbkvsc67vzixv44wggs58li6acsanwq-libyaml-0.2.5",
+              "path": "/nix/store/f24wxj9shk78dsc3gyr7a39n42lz1ckf-libyaml-0.2.6",
               "default": true
             },
             {
               "name": "dev",
-              "path": "/nix/store/srihv22qghlgawdc66gkdb1pj5800kb7-libyaml-0.2.5-dev"
+              "path": "/nix/store/hl1hajv6m0s1x7vryz55f0arhblwshf1-libyaml-0.2.6-dev"
             }
           ],
-          "store_path": "/nix/store/vfbkvsc67vzixv44wggs58li6acsanwq-libyaml-0.2.5"
+          "store_path": "/nix/store/f24wxj9shk78dsc3gyr7a39n42lz1ckf-libyaml-0.2.6"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/35criiiaf6i3lfxa1n2rqqhvkgyfcbdj-libyaml-0.2.5",
+              "path": "/nix/store/0jnl227s44wsi73jcc7vjazx2f6ly6gj-libyaml-0.2.6",
               "default": true
             },
             {
               "name": "dev",
-              "path": "/nix/store/xz29ifq0gm9863pyvvsxf14jw185q628-libyaml-0.2.5-dev"
+              "path": "/nix/store/qyx5zq21gs1y8h6iyqp1jv0i87k68gcx-libyaml-0.2.6-dev"
             }
           ],
-          "store_path": "/nix/store/35criiiaf6i3lfxa1n2rqqhvkgyfcbdj-libyaml-0.2.5"
-        },
-        "x86_64-darwin": {
-          "outputs": [
-            {
-              "name": "out",
-              "path": "/nix/store/gqx9d651w63222g2yv1d6a8z9q6hvazc-libyaml-0.2.5",
-              "default": true
-            },
-            {
-              "name": "dev",
-              "path": "/nix/store/9w0qcawjm307yzywm38lb0xd02z9z8p9-libyaml-0.2.5-dev"
-            }
-          ],
-          "store_path": "/nix/store/gqx9d651w63222g2yv1d6a8z9q6hvazc-libyaml-0.2.5"
+          "store_path": "/nix/store/0jnl227s44wsi73jcc7vjazx2f6ly6gj-libyaml-0.2.6"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/fshnxh4m8v2y646ggv0zavf8zmhmlqsx-libyaml-0.2.5",
+              "path": "/nix/store/2b9izhcd4zlzqm6frcgfvp3xq9zycbna-libyaml-0.2.6",
               "default": true
             },
             {
               "name": "dev",
-              "path": "/nix/store/w8rnlm083pmz1bwyjm8a719749fvqzvg-libyaml-0.2.5-dev"
+              "path": "/nix/store/rpynkqs98hzqfzlyz4mi8ljq2lcizy7x-libyaml-0.2.6-dev"
             }
           ],
-          "store_path": "/nix/store/fshnxh4m8v2y646ggv0zavf8zmhmlqsx-libyaml-0.2.5"
+          "store_path": "/nix/store/2b9izhcd4zlzqm6frcgfvp3xq9zycbna-libyaml-0.2.6"
         }
       }
     },
