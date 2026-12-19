@@ -10,9 +10,9 @@
     "pkg-config":       "latest",
     "shared-mime-info": "2.5.1",
     "postgresql":       { "version": "latest", "outputs": ["out", "lib", "dev"] },
-    "libyaml":          { "version": "0.2.5", "outputs": ["out", "dev"] },
+    "libyaml":          { "version": "0.2.6", "outputs": ["out", "dev"] },
     "zlib":             { "version": "1.3.2", "outputs": ["out", "dev"] },
-    "libffi":           { "version": "3.8.0", "outputs": ["out", "dev"] },
+    "libffi":           { "version": "3.8.1", "outputs": ["out", "dev"] },
     "openssl":          { "version": "3.6.4", "outputs": ["out", "dev"] }
   },
   "env": {
