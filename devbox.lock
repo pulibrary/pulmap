@@ -139,57 +139,57 @@
         }
       }
     },
-    "libffi@3.8.1": {
-      "last_modified": "2026-12-17T07:46:21Z",
-      "resolved": "github:NixOS/nixpkgs/1e69be93f90631933f1b6cb823bc985c152d2575#libffi",
+    "libffi@3.8.3": {
+      "last_modified": "2026-12-30T06:52:16Z",
+      "resolved": "github:NixOS/nixpkgs/c844c734907996d0ba3628f9b4815934b41e6248#libffi",
       "source": "devbox-search",
-      "version": "3.8.1",
+      "version": "3.8.3",
       "systems": {
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/vbd5nkn9asak2r052w33sfh4a0pkp08k-libffi-3.8.1",
+              "path": "/nix/store/p1k8xx43gcbzsclrb0vh4k5w62vhln7h-libffi-3.8.3",
               "default": true
             },
             {
               "name": "man",
-              "path": "/nix/store/lsn7bs7mbhfm5qjmpbcb1dxybr7v0x2y-libffi-3.8.1-man",
+              "path": "/nix/store/16kk3lw940ggg9vh4qzh9mp87hlbnhql-libffi-3.8.3-man",
               "default": true
             },
             {
               "name": "dev",
-              "path": "/nix/store/jr03g7lc73zn7mcgy5kwjigayqbzp0ba-libffi-3.8.1-dev"
+              "path": "/nix/store/y62h47c683jnwyd0gvpcdn9vbijjzqsy-libffi-3.8.3-dev"
             },
             {
               "name": "info",
-              "path": "/nix/store/xlb5nskb4jdb0yhngqkjfljg9i9f12nq-libffi-3.8.1-info"
+              "path": "/nix/store/5h1nv7m5agragzzcbhlyvl693rs7w456-libffi-3.8.3-info"
             }
           ],
-          "store_path": "/nix/store/vbd5nkn9asak2r052w33sfh4a0pkp08k-libffi-3.8.1"
+          "store_path": "/nix/store/p1k8xx43gcbzsclrb0vh4k5w62vhln7h-libffi-3.8.3"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/sbkixlys5sf8y4lkq497bpaw0knijcdk-libffi-3.8.1",
+              "path": "/nix/store/ix4c85mg3dv6l7cxfd11zzhv27fr4bsw-libffi-3.8.3",
               "default": true
             },
             {
               "name": "man",
-              "path": "/nix/store/d5f7jf89zmirqidwl3hmicmy9k17wjrn-libffi-3.8.1-man",
+              "path": "/nix/store/8fhhxdicsq4hp2as8szy1b1r27s6byza-libffi-3.8.3-man",
               "default": true
             },
             {
               "name": "dev",
-              "path": "/nix/store/npx722hf5jwsdjwi7hfqm7pypdjkgji4-libffi-3.8.1-dev"
+              "path": "/nix/store/nz0ickyzyvpx6q1dpkcyhbbrqylnc6l8-libffi-3.8.3-dev"
             },
             {
               "name": "info",
-              "path": "/nix/store/4q7vv5m5grc666v2xdj7w3gfrj44hki2-libffi-3.8.1-info"
+              "path": "/nix/store/r0qsj5qzaam6n1drn2z48bgbpvr79w6w-libffi-3.8.3-info"
             }
           ],
-          "store_path": "/nix/store/sbkixlys5sf8y4lkq497bpaw0knijcdk-libffi-3.8.1"
+          "store_path": "/nix/store/ix4c85mg3dv6l7cxfd11zzhv27fr4bsw-libffi-3.8.3"
         }
       }
     },
@@ -893,80 +893,80 @@
         }
       }
     },
-    "zsh@5.9.2": {
-      "last_modified": "2026-11-29T13:33:18Z",
-      "resolved": "github:NixOS/nixpkgs/d9479961b0aad699cf4ab2f6b5b4d8751dabeaea#zsh",
+    "zsh@5.9.3": {
+      "last_modified": "2026-12-30T06:52:16Z",
+      "resolved": "github:NixOS/nixpkgs/c844c734907996d0ba3628f9b4815934b41e6248#zsh",
       "source": "devbox-search",
-      "version": "5.9.2",
+      "version": "5.9.3",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/bxpgxv9riav8x2n3kxx41khihlsrppnx-zsh-5.9.2",
+              "path": "/nix/store/hyxlsbwn5rxbqicxqg0b3rqpr9p2wbja-zsh-5.9.3",
               "default": true
             },
             {
               "name": "man",
-              "path": "/nix/store/ps3s6bpj1zbgxs69s1vymmblnzca4pkm-zsh-5.9.2-man",
+              "path": "/nix/store/kj2mr83llg252dipmv95hdi0dxlr36lv-zsh-5.9.3-man",
               "default": true
             },
             {
               "name": "doc",
-              "path": "/nix/store/vjv5cl8y4xpx6744s27hi6iqsv8b3xy7-zsh-5.9.2-doc"
+              "path": "/nix/store/x9hpvzym4z8bsdnsiz2ap7wyn446inp5-zsh-5.9.3-doc"
             },
             {
               "name": "info",
-              "path": "/nix/store/f6sr991n7ihm1x2aqxjls2nda4bxc1lz-zsh-5.9.2-info"
+              "path": "/nix/store/lxlk6ak60033n1lhrw39fdlk90hw4hv4-zsh-5.9.3-info"
             }
           ],
-          "store_path": "/nix/store/bxpgxv9riav8x2n3kxx41khihlsrppnx-zsh-5.9.2"
+          "store_path": "/nix/store/hyxlsbwn5rxbqicxqg0b3rqpr9p2wbja-zsh-5.9.3"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/v4n8g92hwqz2apx4zjgwr33lh7wdmfyi-zsh-5.9.2",
+              "path": "/nix/store/72rnfn0dhzbjl1p3afhczpjbsp4xl3vd-zsh-5.9.3",
               "default": true
             },
             {
               "name": "man",
-              "path": "/nix/store/7l98nmlxd8zyvmvkv4mm0aw9a8nshqpr-zsh-5.9.2-man",
+              "path": "/nix/store/0ci0p4nl2q1fkgzim991whmxxyhpbfks-zsh-5.9.3-man",
               "default": true
             },
             {
               "name": "doc",
-              "path": "/nix/store/khvq1zqlnxdbir1l5hw1yc5wsgk5jniw-zsh-5.9.2-doc"
+              "path": "/nix/store/m253w64mcag6irs1hxjc946zkp7zqd1v-zsh-5.9.3-doc"
             },
             {
               "name": "info",
-              "path": "/nix/store/308ijl306a08wciswwgr8yyfknlrqvqk-zsh-5.9.2-info"
+              "path": "/nix/store/fzx8a7il1dbm39wylxsc9rlgnhrk202b-zsh-5.9.3-info"
             }
           ],
-          "store_path": "/nix/store/v4n8g92hwqz2apx4zjgwr33lh7wdmfyi-zsh-5.9.2"
+          "store_path": "/nix/store/72rnfn0dhzbjl1p3afhczpjbsp4xl3vd-zsh-5.9.3"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/q7vyygxg58qdiz0pz06c93xrfskb32y0-zsh-5.9.2",
+              "path": "/nix/store/ny5pj1mi6s2rjhc57r53gfmg84h0npp3-zsh-5.9.3",
               "default": true
             },
             {
               "name": "man",
-              "path": "/nix/store/p91bpf7qbbijc73ldj1zafll1076wx0k-zsh-5.9.2-man",
+              "path": "/nix/store/clc7byclz3ck1klhrx0hhf4i0bxy8zaq-zsh-5.9.3-man",
               "default": true
             },
             {
               "name": "doc",
-              "path": "/nix/store/j07n39cjz0zrc1xg5i2q8jgvq6ja776y-zsh-5.9.2-doc"
+              "path": "/nix/store/qj5k2i3jawmqaisa9m3fslrn1mq9syfb-zsh-5.9.3-doc"
             },
             {
               "name": "info",
-              "path": "/nix/store/zz459iwirjyig38hx73vsrc540x3km7a-zsh-5.9.2-info"
+              "path": "/nix/store/fm0fcrm10668pagighqqa10vwlxv5ckl-zsh-5.9.3-info"
             }
           ],
-          "store_path": "/nix/store/q7vyygxg58qdiz0pz06c93xrfskb32y0-zsh-5.9.2"
+          "store_path": "/nix/store/ny5pj1mi6s2rjhc57r53gfmg84h0npp3-zsh-5.9.3"
         }
       }
     }
